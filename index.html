@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Investiture — Premium 3D Scene</title>
+  <meta name="description" content="Interactive 3D palace investiture diorama with full-length figures, state room architecture, camera presets, shading modes, and .glb export." />
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/three.module.js",
+        "three/addons/": "./vendor/three/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="viewer-container">
+    <canvas id="viewer-canvas" aria-label="Interactive 3D Royal Investiture Scene"></canvas>
+  </div>
+
+  <header class="top-bar">
+    <div class="brand-block">
+      <span class="brand-eyebrow">Ahmed · Private 3D Collection</span>
+      <h1 class="brand-title">Royal Investiture</h1>
+      <p class="brand-sub">State Room Ceremonial Diorama · Full-Length 3D Scene</p>
+    </div>
+
+    <div class="top-actions">
+      <div class="pill-group" role="group" aria-label="Scene mode">
+        <button class="btn active" data-mode="diorama" title="Full 3D volumetric diorama">3D Diorama</button>
+        <button class="btn" data-mode="relief" title="Depth-displaced 3D relief mesh from estimate-depth">Depth Relief</button>
+      </div>
+      <button id="btn-autorotate" class="btn btn-surface" aria-pressed="false" title="Toggle gentle auto-rotate (Space)">Auto-Rotate</button>
+      <button id="btn-download" class="btn btn-download" title="Export full 3D scene as .glb">Download .GLB</button>
+    </div>
+  </header>
+
+  <aside class="info-rail" aria-label="Scene information">
+    <div class="info-card">
+      <div class="card-label">
+        <span>Reference Photo</span>
+        <span>Click to enlarge</span>
+      </div>
+      <div class="ref-thumb-wrap" id="ref-open-btn" role="button" tabindex="0" aria-label="Open reference photograph">
+        <img src="assets/reference.jpg" alt="Reference investiture photograph" />
+      </div>
+    </div>
+
+    <div class="info-card">
+      <div class="card-label"><span>The Moment</span></div>
+      <p class="card-copy">
+        In a gilded cream-and-gold state room, the uniformed figure pins a chest insignia onto the recipient in a blue three-piece suit, framed by a red velvet backdrop, chandelier, and seated orchestra.
+      </p>
+    </div>
+
+    <div class="info-card">
+      <div class="card-label"><span>Controls</span></div>
+      <p class="controls-hint">
+        <strong>Drag</strong> to orbit · <strong>Scroll / Pinch</strong> to zoom · <strong>Right-drag</strong> to pan · Keys <strong>1–6</strong> presets · <strong>R</strong> reset
+      </p>
+    </div>
+  </aside>
+
+  <nav class="bottom-dock" aria-label="Viewer controls">
+    <div class="pill-group" role="group" aria-label="Camera presets">
+      <button class="btn active" data-preset="photo">Photo Angle</button>
+      <button class="btn" data-preset="threeQuarter">3/4 View</button>
+      <button class="btn" data-preset="side">Side View</button>
+      <button class="btn" data-preset="rear">Rear View</button>
+      <button class="btn" data-preset="closeup">Close-Up</button>
+      <button class="btn" data-preset="top">Top-Down</button>
+    </div>
+
+    <div class="pill-group" role="group" aria-label="Shading modes">
+      <button class="btn active" data-shading="color">Full Colour</button>
+      <button class="btn" data-shading="clay">Clay</button>
+      <button class="btn" data-shading="wireframe">Wireframe</button>
+    </div>
+  </nav>
+
+  <div class="modal-backdrop" id="ref-modal" aria-hidden="true">
+    <div class="modal-card">
+      <img src="assets/reference.jpg" alt="Cleaned reference investiture photograph" />
+      <div class="modal-caption">
+        <span>Reference Photograph (annotation &amp; vignette removed)</span>
+        <button class="btn btn-surface" id="ref-close-btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

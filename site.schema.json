@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "theme": {
+    "primary": "#0b0a09",
+    "accent": "#d4af64",
+    "surface": "#161412",
+    "text": "#f4efe6"
+  },
+  "meta": {
+    "title": "Royal Investiture — Premium 3D Scene",
+    "description": "Interactive 3D palace investiture diorama for Ahmed, featuring full-length figures, complete state room architecture, camera presets, shading modes, and .glb export."
+  },
+  "hero": {
+    "headline": "Royal Investiture",
+    "subheadline": "State Room Ceremonial Diorama · Interactive 3D Edition",
+    "cta_label": "Download .GLB",
+    "cta_href": "#download-glb",
+    "image": "assets/reference.jpg"
+  },
+  "sections": [
+    {
+      "id": "scene-highlights",
+      "type": "gallery",
+      "heading": "Scene Inventory",
+      "items": [
+        {
+          "id": "figure-a",
+          "name": "Ceremonial Naval Uniform",
+          "price": "Figure A · Left",
+          "description": "Knee-length dark navy tunic with gold-trimmed high collar, crown epaulette, braided gold aiguillette, winged chest badge, red-striped gold belt, and extended pinning hand.",
+          "image": "assets/reference.jpg"
+        },
+        {
+          "id": "figure-b",
+          "name": "Three-Piece Blue Suit",
+          "price": "Figure B · Right",
+          "description": "Full-length tailored blue three-piece suit, pale shirt, patterned blue tie, glasses, and full dark beard, receiving the chest insignia.",
+          "image": "assets/reference.jpg"
+        },
+        {
+          "id": "palace-room",
+          "name": "Gilded State Room",
+          "price": "360° Environment",
+          "description": "Warm cream-and-gold panelled palace interior with carved rear cartouche, red velvet backdrop, glowing chandelier, seated orchestra, and terracotta carpet.",
+          "image": "assets/reference.jpg"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "note": "Personal 3D Showcase for Ahmed · Self-contained WebGL Diorama"
+  }
+}
